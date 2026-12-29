@@ -5,11 +5,11 @@ window.TM = {
   goi: [
     { ma: 'gon', ten: 'Gọn', gia: 1500000, lau: 'khoảng 10 ngày', cau: 'Đủ thông tin, gọn gàng, khách tìm là thấy.',
       co: ['Dựng trên bộ khung của trang Sương, đổi màu, chữ, ảnh theo quán', 'Có ảnh xem trước khi gửi link qua Zalo, Facebook', '2 vòng chỉnh sửa', 'Sửa lỗi miễn phí 3 tháng'] },
-    { ma: 'rieng', ten: 'Riêng', gia: 2900000, lau: '14 đến 21 ngày', cau: 'Có một nét mà khách nhớ, không lẫn quán khác.', nen: true,
+    { ma: 'rieng', ten: 'Riêng', gia: 2900000, lau: '14 đến 21 ngày', cau: 'Có một nét mà khách nhớ, không lẫn quán khác.', nen: true, nhan: 'Hợp đa số quán',
       co: ['Mọi thứ của gói Gọn', 'Phần đầu trang vẽ riêng cho quán', 'Một hiệu ứng theo câu chuyện quán, như cuộn để rang hạt ở trang Sương', 'Tên miền .com năm đầu', '3 vòng chỉnh sửa', 'Sửa lỗi miễn phí 3 tháng'] },
     /* Gói này là đề xuất. Muốn bỏ thì đổi hien: true thành hien: false */
-    { ma: 'dienanh', ten: 'Điện ảnh', gia: 5900000, lau: 'hẹn theo từng quán', cau: 'Cả trang như một thước phim về quán.', hien: true,
-      co: ['Mọi thứ của gói Riêng', 'Làm theo kiểu trang Sương kính: video, mặt kính lau được, âm thanh', 'Thực đơn kể bằng hình lớn', 'Quán chuẩn bị ảnh và video đẹp, hoặc trả riêng tiền chụp'] }
+    { ma: 'dienanh', ten: 'Điện ảnh', gia: 5900000, lau: 'hẹn theo từng quán', cau: 'Cả trang như một thước phim về quán.', hien: true, vip: true, nhan: 'Làm kỹ nhất',
+      co: ['Mọi thứ của gói Riêng', 'Mặt kính đọng sương, khách lau được bằng tay', 'Video của quán chạy sau mặt kính', 'Âm thanh của quán, khách bấm mới kêu', 'Thực đơn kể bằng hình lớn', 'Quán chuẩn bị ảnh và video đẹp, hoặc trả riêng tiền chụp'] }
   ],
   them: [
     { ten: 'Tên miền .com năm đầu', gia: 350000, saN: ['rieng', 'dienanh'] },

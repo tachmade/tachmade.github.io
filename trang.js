@@ -22,7 +22,7 @@ tl.nghe=q=>{if(q>3.2&&tl.t>=1)ke()};            // khuấy đủ vòng thì sang
 {let p;tl.cv.addEventListener('pointerdown',e=>p=[e.clientX,e.clientY]);tl.cv.addEventListener('click',e=>{if(!p||Math.hypot(e.clientX-p[0],e.clientY-p[1])<8)ke()})}
 
 /* ---- clip trang mẫu ---- */
-const tatCa=$$('.quan'),chay=q=>$$('video',q).forEach(v=>{if(!v.offsetParent)return;if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}),nghi=q=>$$('video',q).forEach(v=>v.pause());
+const tatCa=$$('.quan,.vip2'),chay=q=>$$('video',q).forEach(v=>{if(!v.offsetParent)return;if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}),nghi=q=>$$('video',q).forEach(v=>v.pause());
 const ap=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){ap.unobserve(e.target);$$('video',e.target).forEach(v=>{if(v.offsetParent)v.poster=v.dataset.poster})}}),{rootMargin:'1100px 0px'});const bia=()=>tatCa.forEach(q=>ap.observe(q));document.readyState=='complete'?bia():addEventListener('load',bia);
 const io=new IntersectionObserver(es=>es.forEach(e=>{const q=e.target;q.thay=e.isIntersecting;q.thay&&!q.tat?chay(q):nghi(q)}),{threshold:.12});
 tatCa.forEach(q=>{q.tat=im;const b=$('.dung',q),ghi=()=>{b.textContent=q.tat?'Chạy clip':'Dừng clip'};b.removeAttribute('aria-pressed');ghi();b.onclick=()=>{q.tat=!q.tat;ghi();q.tat?nghi(q):chay(q)};io.observe(q)});
@@ -37,7 +37,8 @@ ob.addEventListener('change',e=>{if(e.target.tagName=='INPUT')e.target.value=(mo
 
 /* ---- giá ---- */
 const goi=D.goi.filter(g=>g.hien!==false);$('#con-suat').textContent=D.conSuat;
-$('#o-goi').innerHTML=goi.map(g=>`<article class="${g.nen?'nen':''}"><h3>${g.ten}${g.nen?'<span>Nên chọn</span>':''}</h3><p class="cau">${g.cau}</p><p class="so">${tien(g.gia)}</p><p class="lau">Bàn giao: ${g.lau}</p><ul>${g.co.map(c=>`<li>${c}</li>`).join('')}</ul><a class="nut" href="#tinh" data-chon="${g.ma}">Tính với gói ${g.ten}</a></article>`).join('');
+$('#o-goi').innerHTML=goi.map(g=>`<article class="${g.nen?'nen':g.vip?'vipgoi':''}">${g.vip?'<img src="media/gia-kinh.webp" width="900" height="420" loading="lazy" decoding="async" alt="">':''}<h3>${g.ten}${g.nhan?`<span>${g.nhan}</span>`:''}</h3><p class="cau">${g.cau}</p><p class="so">${tien(g.gia)}</p><p class="lau">Bàn giao: ${g.lau}</p><ul>${g.co.map(c=>`<li>${c}</li>`).join('')}</ul><a class="nut" href="#tinh" data-chon="${g.ma}">Tính với gói ${g.ten}</a></article>`).join('');
+{const v=goi.find(g=>g.vip);if(v)$('#vip-gia').textContent=tien(v.gia)}
 $('#o-chon').innerHTML=goi.map(g=>`<label><input type="radio" name="goi" value="${g.ma}" ${g.nen?'checked':''}><span>${g.ten}</span></label>`).join('');
 $('#o-sau').innerHTML=D.sau.map((s,i)=>`<label class="dong"><input type="radio" name="sau" value="${i}" ${i?'':'checked'}><span>${s.ten}<small>${s.ghi}</small></span><b>${s.gia?tien(s.gia)+'/tháng':'0 đ'}</b></label>`).join('');
 const f=$('#tinh'),chonThem=new Set;let phieu='';
