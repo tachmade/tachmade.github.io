@@ -9,8 +9,9 @@ window.TM = {
       co: ['Mọi thứ của gói Gọn', 'Phần đầu trang vẽ riêng cho quán', 'Một hiệu ứng theo câu chuyện quán, như cuộn để rang hạt ở trang Sương', 'Tên miền .com năm đầu', '3 vòng chỉnh sửa', 'Sửa lỗi miễn phí 3 tháng'] },
     /* Gói này là đề xuất. Muốn bỏ thì đổi hien: true thành hien: false */
     { ma: 'dienanh', ten: 'Điện ảnh', gia: 5900000, lau: 'hẹn theo từng quán', cau: 'Khách chưa tới mà đã thấy không khí quán.', hien: true, vip: true, nhan: 'Làm kỹ nhất',
-      co: ['Mọi thứ của gói Riêng', 'Một ý tưởng mở đầu nghĩ riêng cho quán', 'Video và ảnh của quán chạy tràn màn hình', 'Phần để khách tự tay chạm, kéo, khám phá', 'Thực đơn kể bằng hình lớn', 'Âm thanh của quán, khách bấm mới kêu'],
-      ghi: 'Quán cần có ảnh và video đẹp, hoặc trả riêng tiền chụp.', mau: ['Sương kính', 'suong-kinh/index.html'] }
+      /* dòng nào có tên cảnh thì bấm vào là phim trên thẻ đổi theo */
+      co: ['Mọi thứ của gói Riêng', ['Ý tưởng mở đầu nghĩ riêng cho quán', 'doi'], ['Video, ảnh của quán tràn màn hình', 'rot'], ['Chỗ để khách tự tay chạm và kéo', 'meo'], ['Thực đơn kể bằng hình lớn', 'mon'], ['Âm thanh thật của quán', 'lua']],
+      ghi: 'Quán cần có ảnh và video đẹp, hoặc trả riêng tiền chụp.' }
   ],
   them: [
     { ten: 'Tên miền .com năm đầu', gia: 350000, saN: ['rieng', 'dienanh'] },

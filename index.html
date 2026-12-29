@@ -50,35 +50,6 @@
 </section>
 
 <main>
-<!--VIP-->
-<section class="vip" id="dien-anh">
-  <div class="vip-phim" aria-hidden="true"></div>
-  <div class="vip-tren"><h2 aria-live="polite">Quán của bạn</h2></div>
-  <div class="vip-duoi">
-    <div>
-      <p class="vip-to">Gói Điện ảnh: trang mở ra như một thước phim về quán bạn</p>
-      <p class="hang"><a class="nut" href="#gia" data-chon="dienanh">Xem gói Điện ảnh</a><button class="chu" type="button" id="vip-dung">Dừng video</button></p>
-    </div>
-    <form>
-      <label for="vip-ten">Thử đặt tên quán bạn lên phim</label>
-      <input id="vip-ten" maxlength="26" autocomplete="off" enterkeyhint="done" placeholder="Tên quán">
-      <div class="vip-canh" role="group" aria-label="Đổi cảnh phim"><button type="button" data-canh="rot" aria-pressed="true">Pha tay</button><button type="button" data-canh="lua" aria-pressed="false">Bếp rang</button><button type="button" data-canh="doi" aria-pressed="false">Đồi sớm</button></div>
-    </form>
-  </div>
-</section>
-<section class="vip2" data-ban="kinh">
-  <div class="vip2-dau"><h2>Quán đẹp mà trang chỉ có địa chỉ thì phí</h2><p>Gói này dành cho quán có không gian đáng khoe. Dưới đây là vài thứ tôi có thể đưa vào, chọn món nào thì tùy câu chuyện của quán.</p></div>
-  <ul class="phim">
-    <li class="p1"><video muted loop playsinline preload="none" width="412" height="824" data-poster="media/meo-dt.webp" data-src="media/meo-dt.mp4" aria-label="Một trang mẫu trên điện thoại, khách kéo mở cửa sổ gặp mèo"></video><h3>Chạm là đáp lại</h3><p>Một chỗ để khách tự tay nghịch, rồi nhớ tên quán.</p></li>
-    <li class="p2"><video muted loop playsinline preload="none" width="1280" height="720" data-poster="suong-kinh/media/lua.webp" data-src="suong-kinh/media/lua.mp4" aria-label="Rang cà phê trên bếp củi"></video><h3>Video của quán, tràn màn hình</h3><p>Bếp lửa lúc rang, góc ngồi có nắng, tay người pha.</p></li>
-    <li class="p3"><img src="media/rang.webp" width="720" height="720" loading="lazy" decoding="async" alt="Khay cà phê đang rang"><h3>Nghề của quán</h3><p>Quán tự rang thì cho khách rang thử một mẻ ngay trên trang.</p></li>
-    <li class="p4"><img src="suong-kinh/assets/menu-bacxiu.webp" width="900" height="1350" loading="lazy" decoding="async" alt="Ly bạc xỉu đá"><h3>Thực đơn bằng hình</h3><p>Chọn món nào, món đó hiện đầy màn hình.</p></li>
-    <li class="p5"><h3>Có cả tiếng</h3><p>Tiếng chim buổi sớm, tiếng hạt nổ lách tách, hay tiếng phố trước cửa quán. Khách bấm mới kêu.</p><button class="nut" type="button" id="vip-tieng" aria-pressed="false">Nghe thử tiếng chim</button></li>
-  </ul>
-  <div class="vip2-gia"><p class="so" id="vip-gia"></p><p>Giá trọn gói Điện ảnh cho ba quán đầu tiên.</p><p class="hang"><a class="nut" href="#tinh" data-chon="dienanh">Tính với gói Điện ảnh</a><button class="chu dung" type="button">Dừng clip</button></p></div>
-</section>
-<!--/VIP-->
-
 <section class="gioi" id="mau">
   <h2>Năm quán, năm trang chẳng giống nhau</h2>
   <p>Đây là năm quán tôi tự nghĩ ra để làm mẫu, chưa phải khách thật. Trang thì chạy thật: bấm vào, dùng thử thoải mái, nhất là trên điện thoại.</p>
@@ -121,14 +92,23 @@
     <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/meo-dt.webp" data-src="media/meo-dt.mp4" aria-label="Trang Nhà Mười Hai Ria trên điện thoại"></video>
   </div>
 </article>
-<article class="quan" data-ban="kinh" id="q-kinh">
-  <div class="quan-chu"><h3>Sương kính</h3><p class="loai">Quán rang ở phố cổ</p><p class="ke">Khách đưa tay lau lớp sương trên kính, phố và đồi cà phê hiện ra phía sau. Có video, có tiếng, có khay hạt để tự rang.</p>
-    <dl><div><dt>Hợp với</dt><dd>Quán có không gian đẹp, có ảnh và video để khoe.</dd></div><div><dt>Muốn làm kiểu này</dt><dd><a href="#gia" data-chon="dienanh">Gói Điện ảnh</a></dd></div></dl>
-    <p class="hang"><a class="nut" href="suong-kinh/index.html" target="_blank" rel="noopener">Mở trang Sương kính</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+<article class="quan chot" data-ban="kinh" id="q-kinh">
+  <div class="quan-chu"><h3>Sương kính</h3><p class="loai">Quán rang ở phố cổ</p><p class="ke">Kính đang mờ, bạn đưa tay lau thử đi. Phía sau là đồi cà phê, phố cổ và bếp rang.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quán có không gian đẹp, có ảnh và video để khoe.</dd></div></dl>
+    <p class="hang"><a class="nut" href="suong-kinh/index.html" target="_blank" rel="noopener">Mở trang Sương kính</a><button class="chu dung" type="button">Dừng clip</button></p></div>
   <div class="quan-hinh">
-    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/kinh.webp" data-src="media/kinh.mp4" aria-label="Trang Sương kính trên máy tính"></video>
+    <div class="song"><canvas aria-hidden="true"></canvas><div class="song-cho" aria-hidden="true"><span>Sương kính</span></div></div>
     <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/kinh-dt.webp" data-src="media/kinh-dt.mp4" aria-label="Trang Sương kính trên điện thoại"></video>
+    <form class="song-tay"><div><label for="song-ten">Viết tên quán bạn lên kính</label><input id="song-ten" maxlength="26" autocomplete="off" enterkeyhint="done" placeholder="Tên quán"></div>
+      <div class="song-canh" role="group" aria-label="Cảnh sau mặt kính"><button type="button" data-canh="doi" aria-pressed="true">Đồi sớm</button><button type="button" data-canh="pho" aria-pressed="false">Phố cổ</button><button type="button" data-canh="lua" aria-pressed="false">Bếp rang</button></div></form>
   </div>
+  <ul class="chot-mon">
+    <li><video muted loop playsinline preload="none" width="540" height="870" data-poster="suong-kinh/media/rot-m.webp" data-src="suong-kinh/media/rot-m.mp4" aria-label="Rót nước pha cà phê"></video><h4>Video tràn màn hình</h4><p>Lướt tới đâu, phim chạy tới đó.</p></li>
+    <li><img src="media/rang.webp" width="440" height="550" loading="lazy" decoding="async" alt="Khay cà phê đang rang"><h4>Tự tay rang một mẻ</h4><p>Kéo lửa, hạt ngả từ xanh sang nâu.</p></li>
+    <li><img src="suong-kinh/assets/menu-bacxiu.webp" width="900" height="1350" loading="lazy" decoding="async" alt="Ly bạc xỉu đá"><h4>Thực đơn bằng hình</h4><p>Chọn món nào, món đó hiện lớn.</p></li>
+    <li><img src="suong-kinh/media/chin-m.webp" width="540" height="870" loading="lazy" decoding="async" alt="Cà phê chín đỏ trên cành"><h4>Có cả tiếng</h4><button class="chu" type="button" id="nghe-chim" aria-pressed="false">Nghe thử tiếng chim</button></li>
+  </ul>
+  <p class="chot-goi"><span>Muốn làm kiểu này</span><a href="#gia" data-chon="dienanh">Gói Điện ảnh</a></p>
 </article>
 <!--/DU-AN-->
 
@@ -237,6 +217,6 @@
 <script src="du-lieu.js"></script>
 <script src="tach.js"></script>
 <script src="trang.js"></script>
-<script src="vip.js"></script>
+<script src="kinh-song.js"></script>
 </body>
 </html>
