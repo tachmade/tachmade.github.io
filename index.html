@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>tachmade, website cho quán cà phê</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Website thiết kế riêng cho quán cà phê, trà, tiệm bánh. Xem năm trang mẫu chạy thật, bảng giá rõ ràng, quán tự sửa thực đơn bằng Google Sheets.">
+<meta name="theme-color" content="#0f4b45">
+<meta property="og:type" content="website">
+<meta property="og:title" content="tachmade, website riêng cho quán cà phê">
+<meta property="og:description" content="Năm trang mẫu chạy thật và bảng giá rõ ràng.">
+<meta property="og:image" content="https://tachmade.github.io/media/og.jpg">
+<meta property="og:url" content="https://tachmade.github.io/">
+<link rel="canonical" href="https://tachmade.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/arima-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/arima-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/mat-kinh.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="nhay" href="#mau">Tới phần trang mẫu</a>
+
+<section class="mo" id="dau" data-ban="kinh">
+  <div class="tran" aria-hidden="true"></div>
+  <header class="dau">
+    <a class="ten" href="#dau">tachmade</a>
+    <nav aria-label="Trong trang"><a href="#mau">Trang mẫu</a><a href="#gia">Bảng giá</a><a href="#hoi">Hỏi đáp</a></nav>
+    <a class="nut nho" href="https://zalo.me/0342667112" target="_blank" rel="noopener">Nhắn Zalo</a>
+  </header>
+  <div class="tach" id="tach-lon">
+    <img class="mat" src="media/mat-kinh.webp" alt="" width="900" height="900" fetchpriority="high">
+    <canvas aria-hidden="true"></canvas>
+    <picture><source media="(max-width:760px)" srcset="media/tach-1100.webp"><img class="su" src="media/tach-900.webp" srcset="media/tach-900.webp 900w, media/tach-1500.webp 1500w" sizes="(max-width:760px) 820px, 1200px" alt="Tách cà phê sứ nhìn từ trên xuống, mặt cà phê là trang web của một quán" width="1500" height="1500" fetchpriority="high"></picture>
+  </div>
+  <div class="loi">
+    <h1>Website riêng cho quán cà&nbsp;phê của&nbsp;bạn</h1>
+    <p>Mỗi quán một trang, không trang nào giống trang nào. Khuấy thử mặt cà phê để xem.</p>
+    <p class="hang"><a class="nut" href="#gia">Xem bảng giá</a><a class="chu" href="#mau">Xem năm trang mẫu</a></p>
+  </div>
+  <div class="khay" role="group" aria-label="Chọn tách để xem trang mẫu">
+    <button type="button" data-q="kinh" aria-pressed="true">Sương kính</button>
+    <button type="button" data-q="suong" aria-pressed="false">Sương</button>
+    <button type="button" data-q="gac" aria-pressed="false">Gác Chữ</button>
+    <button type="button" data-q="ghe" aria-pressed="false">Ghé</button>
+    <button type="button" data-q="meo" aria-pressed="false">Nhà Mười Hai Ria</button>
+  </div>
+</section>
+
+<main>
+<section class="gioi" id="mau">
+  <h2>Năm quán, năm trang chẳng giống nhau</h2>
+  <p>Đây là năm quán tôi tự nghĩ ra để làm mẫu, chưa phải khách thật. Trang thì chạy thật: bấm vào, dùng thử thoải mái, nhất là trên điện thoại.</p>
+</section>
+
+<!--DU-AN-->
+<article class="quan" data-ban="kinh" id="q-kinh">
+  <div class="quan-chu"><h3>Sương kính</h3><p class="loai">Quán rang ở phố cổ</p><p class="ke">Khách đưa tay lau lớp sương trên kính, phố và đồi cà phê hiện ra phía sau. Có video, có tiếng, có thực đơn.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quán có không gian đẹp, có ảnh và video để khoe.</dd></div><div><dt>Muốn làm kiểu này</dt><dd><a href="#gia" data-chon="dienanh">Gói Điện ảnh</a></dd></div></dl>
+    <p class="hang"><a class="nut" href="suong-kinh/index.html" target="_blank" rel="noopener">Mở trang Sương kính</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+  <div class="quan-hinh">
+    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/kinh.webp" data-src="media/kinh.mp4" aria-label="Trang Sương kính trên máy tính"></video>
+    <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/kinh-dt.webp" data-src="media/kinh-dt.mp4" aria-label="Trang Sương kính trên điện thoại"></video>
+  </div>
+</article>
+<article class="quan" data-ban="suong" id="q-suong">
+  <div class="quan-chu"><h3>Sương</h3><p class="loai">Cà phê rang mỗi sáng</p><p class="ke">Khách cuộn trang để rang một hạt cà phê từ xanh tới nâu, rồi chọn độ rang mình thích. Cả trang đổi màu theo.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quán tự rang, quán có quy trình muốn kể.</dd></div><div><dt>Muốn làm kiểu này</dt><dd><a href="#gia" data-chon="rieng">Gói Riêng</a></dd></div></dl>
+    <p class="hang"><a class="nut" href="https://tachmade.github.io/suong-coffee/" target="_blank" rel="noopener">Mở trang Sương</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+  <div class="quan-hinh">
+    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/suong.webp" data-src="media/suong.mp4" aria-label="Trang Sương trên máy tính"></video>
+    <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/suong-dt.webp" data-src="media/suong-dt.mp4" aria-label="Trang Sương trên điện thoại"></video>
+  </div>
+</article>
+<article class="quan" data-ban="gac" id="q-gac">
+  <div class="quan-chu"><h3>Gác Chữ</h3><p class="loai">Cà phê sách trên gác</p><p class="ke">Trang yên như quán: tìm sách trong tủ, gấp góc cuốn mình thích để quán đặt sẵn ở bàn.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quán sách, quán yên tĩnh, quán có nhiều chữ để đọc.</dd></div><div><dt>Muốn làm kiểu này</dt><dd><a href="#gia" data-chon="rieng">Gói Riêng, tủ sách báo giá thêm</a></dd></div></dl>
+    <p class="hang"><a class="nut" href="https://tachmade.github.io/gac-chu/" target="_blank" rel="noopener">Mở trang Gác Chữ</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+  <div class="quan-hinh">
+    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/gac.webp" data-src="media/gac.mp4" aria-label="Trang Gác Chữ trên máy tính"></video>
+    <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/gac-dt.webp" data-src="media/gac-dt.mp4" aria-label="Trang Gác Chữ trên điện thoại"></video>
+  </div>
+</article>
+<article class="quan" data-ban="ghe" id="q-ghe">
+  <div class="quan-chu"><h3>Ghé</h3><p class="loai">Quầy mang đi ở sảnh văn phòng</p><p class="ke">Chọn món, chọn đường đá, chọn giờ lấy, xuống sảnh là có ly. Trang mẫu mô phỏng việc đặt, chưa nối với quầy thật.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quầy mang đi, quán đông giờ sáng.</dd></div><div><dt>Muốn làm kiểu này</dt><dd>Báo giá riêng, vì có phần đặt hàng</dd></div></dl>
+    <p class="hang"><a class="nut" href="https://tachmade.github.io/ghecaffee/" target="_blank" rel="noopener">Mở trang Ghé</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+  <div class="quan-hinh">
+    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/ghe.webp" data-src="media/ghe.mp4" aria-label="Trang Ghé trên máy tính"></video>
+    <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/ghe-dt.webp" data-src="media/ghe-dt.mp4" aria-label="Trang Ghé trên điện thoại"></video>
+  </div>
+</article>
+<article class="quan" data-ban="meo" id="q-meo">
+  <div class="quan-chu"><h3>Nhà Mười Hai Ria</h3><p class="loai">Cà phê mèo trong hẻm</p><p class="ke">Kéo đồng hồ để biết giờ nào bé nào thức, rồi đặt đúng giờ đó để gặp. Có cả trang nhận nuôi.</p>
+    <dl><div><dt>Hợp với</dt><dd>Quán có nhân vật: mèo, chó, cây, cô chủ vui tính.</dd></div><div><dt>Muốn làm kiểu này</dt><dd><a href="#gia" data-chon="rieng">Gói Riêng, đặt giờ và trang phụ báo giá thêm</a></dd></div></dl>
+    <p class="hang"><a class="nut" href="https://tachmade.github.io/nha-muoi-hai-ria/" target="_blank" rel="noopener">Mở trang Nhà Mười Hai Ria</a><button class="chu dung" type="button" aria-pressed="false">Dừng clip</button></p></div>
+  <div class="quan-hinh">
+    <video class="to" muted loop playsinline preload="none" width="1120" height="700" data-poster="media/meo.webp" data-src="media/meo.mp4" aria-label="Trang Nhà Mười Hai Ria trên máy tính"></video>
+    <video class="dt" muted loop playsinline preload="none" width="412" height="824" data-poster="media/meo-dt.webp" data-src="media/meo-dt.mp4" aria-label="Trang Nhà Mười Hai Ria trên điện thoại"></video>
+  </div>
+</article>
+<!--/DU-AN-->
+
+<section class="sheet" id="tu-sua">
+  <div class="sheet-loi">
+    <h2>Đổi giá trong bảng tính, trang web đổi theo</h2>
+    <p>Quán giữ một bảng Google Sheets, sửa như Excel, sửa trên điện thoại cũng được. Bạn thử đổi một con số, hoặc tắt một món xem.</p>
+  </div>
+  <div class="bang">
+    <div class="bang-ten">Thực đơn quán <span>(bảng thử, sửa thoải mái)</span></div>
+    <table>
+      <thead><tr><th scope="col">Món</th><th scope="col">Giá</th><th scope="col">Còn bán</th></tr></thead>
+      <tbody id="o-bang"></tbody>
+    </table>
+  </div>
+  <div class="menu" aria-live="polite">
+    <h3>Hôm nay quán có</h3>
+    <ul id="o-menu"></ul>
+    <p class="nhac">Trên trang thật, sửa xong chờ khoảng 5 phút là khách thấy.</p>
+  </div>
+</section>
+
+<section class="viec">
+  <h2>Có web rồi, quán đỡ được gì?</h2>
+  <dl>
+    <div><dt>“Mấy giờ quán mở cửa vậy?”</dt><dd>Giờ mở cửa, thực đơn, giá, chỗ để xe nằm sẵn một chỗ. Gửi một đường link là xong, đỡ phải trả lời từng tin.</dd></div>
+    <div><dt>“Cuối tuần còn bàn không?”</dt><dd>Khách điền phiếu giữ chỗ, email của quán nhận đủ tên, số điện thoại, ngày giờ, số người.</dd></div>
+    <div><dt>“Quán ở đâu, đi thế nào?”</dt><dd>Một nút mở thẳng Google Maps. Cạnh đó là nút gọi và nút nhắn Zalo.</dd></div>
+    <div><dt>“Quán này có gì hay?”</dt><dd>Khách lạ xem trang là hình dung được không gian và câu chuyện của quán trước khi ghé.</dd></div>
+  </dl>
+  <p class="that">Nói thật: một mình website không tự kéo khách tới. Nó có tác dụng khi được gắn vào Google Maps, Facebook, TikTok và mã QR ở quán. Lúc bàn giao, tôi giúp quán gắn vào những chỗ đó.</p>
+</section>
+
+<section class="gia" id="gia">
+  <div class="gia-dau">
+    <h2>Giá cho ba quán đầu tiên</h2>
+    <p>Tôi mới bắt đầu nhận khách và cần những trang thật đầu tiên, nên giá đang thấp. <strong>Hiện còn <span id="con-suat">3</span> trên 3 suất.</strong> Sau đó gói thấp nhất từ 4,5 triệu.</p>
+  </div>
+  <div class="goi" id="o-goi"></div>
+
+  <div class="tinh">
+    <form id="tinh">
+      <h3>Tính thử cho quán mình</h3>
+      <fieldset><legend>Gói</legend><div class="chon" id="o-chon"></div></fieldset>
+      <fieldset><legend>Gọi thêm, nếu cần</legend><div id="o-them"></div></fieldset>
+      <fieldset><legend>Sau 3 tháng sửa lỗi miễn phí</legend><div id="o-sau"></div></fieldset>
+    </form>
+    <div class="phieu" aria-live="polite">
+      <h3>Phiếu tính tạm</h3>
+      <ul id="p-dong"></ul>
+      <p class="tong"><span>Trả một lần</span><b id="p-tong"></b></p>
+      <p class="chia" id="p-chia"></p>
+      <p class="thang" id="p-thang"></p>
+      <button class="nut" type="button" id="chep">Chép phiếu để gửi Zalo</button>
+      <p class="bao" id="bao" role="status"></p>
+    </div>
+  </div>
+
+  <div class="doi">
+    <div><h3>Gói nào cũng có</h3><ul><li>Trang chạy tốt trên điện thoại</li><li>Nút gọi, Zalo, chỉ đường và phiếu giữ chỗ</li><li>Quán tự sửa thực đơn, giá, giờ mở cửa</li><li>Không mất tiền máy chủ. Quán chỉ trả tên miền, khoảng 300.000 đ mỗi năm</li></ul></div>
+    <div><h3>Đổi lại, tôi xin</h3><ul><li>Một lời nhận xét ngắn sau khi bàn giao</li><li>Được đưa trang của quán vào đây</li><li>Dòng nhỏ “Làm bởi tachmade” ở chân trang</li><li>Quán gửi ảnh và thực đơn trong tuần đầu</li></ul></div>
+  </div>
+</section>
+
+<section class="buoc">
+  <h2>Quán xem và duyệt trước, rồi mới trả đủ</h2>
+  <ol>
+    <li><h3>Nói chuyện 30 phút</h3><p>Gặp ở quán hoặc gọi. Chọn gói, nghĩ ý tưởng riêng cho quán.</p></li>
+    <li><h3>Cọc 30%</h3><p>Chốt qua Zalo: làm những gì, bao lâu, sửa mấy vòng.</p></li>
+    <li class="moc"><h3>Duyệt phần đầu trang</h3><p>Không ưng thì tôi trả lại tiền cọc, không cần lý do.</p></li>
+    <li><h3>Dựng cả trang</h3><p>Quán xem qua link trên điện thoại và góp ý.</p></li>
+    <li><h3>Bàn giao, trả 70%</h3><p>Trang lên tên miền. Tôi chỉ cách sửa bảng tính và gửi tài liệu.</p></li>
+  </ol>
+</section>
+
+<section class="hoi" id="hoi">
+  <h2>Quán hay hỏi</h2>
+  <div>
+    <details><summary>Sao rẻ vậy?</summary><p>Vì tôi mới bắt đầu, chưa có khách thật nào để khoe, và quán chịu làm việc với người mới. Rẻ vì lý do đó, không phải vì làm qua loa.</p></details>
+    <details><summary>Năm sau có phải trả thêm gì không?</summary><p>Chỉ có tên miền, khoảng 300.000 đ mỗi năm với đuôi .com. Trang nằm trên GitHub Pages nên không có phí máy chủ. Hộ kinh doanh còn có thể dùng đuôi .biz.vn, được miễn phí 3 năm từ 1/1/2027.</p></details>
+    <details><summary>Quán chưa có ảnh đẹp thì sao?</summary><p>Gói Gọn và Riêng vẫn làm được với ảnh chụp điện thoại đủ sáng, tôi chỉ quán cách chụp. Gói Điện ảnh cần ảnh và video tốt, quán chuẩn bị hoặc thuê người chụp.</p></details>
+    <details><summary>Trang là của ai?</summary><p>Quán giữ nội dung, ảnh, bảng tính, tên miền và code trang của mình, sau này đổi người làm vẫn mang đi được. Riêng gói Điện ảnh, quán được dùng trang mãi mãi, còn bộ hiệu ứng hình ảnh thuộc về tachmade.</p></details>
+    <details><summary>Hết 3 tháng mà trang lỗi thì sao?</summary><p>Quán có thể dùng gói Giữ nhịp 150.000 đ mỗi tháng, hoặc khi nào cần thì nhắn, tôi báo giá từng lần. Trong 3 tháng đầu, lỗi khiến trang không mở được sẽ được sửa trong hai ngày.</p></details>
+    <details><summary>Giá đã gồm thuế chưa?</summary><p>Chưa gồm VAT. Quán cần hoá đơn thì báo trước giúp tôi.</p></details>
+  </div>
+</section>
+</main>
+
+<section class="cuoi" id="lien-he">
+  <div class="tach" id="tach-cuoi">
+    <canvas aria-hidden="true"></canvas>
+    <img class="su" src="media/tach-900.webp" alt="" width="900" height="900" loading="lazy">
+  </div>
+  <div class="loi">
+    <h2>Tách này để dành cho quán bạn</h2>
+    <form id="ten-quan">
+      <label for="o-ten">Viết tên quán lên mặt cà phê</label>
+      <input id="o-ten" maxlength="26" autocomplete="off" placeholder="Ví dụ: Cà phê Bà Tư">
+    </form>
+    <p>Rồi nhắn tôi một câu. Tôi trả lời trong 24 giờ, và gửi ý tưởng riêng cho quán trong hai ngày, không mất tiền.</p>
+    <p class="hang"><button class="nut" type="button" id="nhan">Chép lời nhắn, mở Zalo</button><a class="chu" href="tel:0342667112">Gọi 0342 667 112</a></p>
+    <p class="bao" id="bao2" role="status"></p>
+  </div>
+  <footer><p>tachmade, làm website cho quán cà phê, trà, tiệm bánh ở Hà Nội.</p><p>Giá áp dụng từ 24/11/2026, chưa gồm VAT. Ảnh trong các trang mẫu được ghi nguồn ở từng trang.</p></footer>
+</section>
+<script src="du-lieu.js"></script>
+<script src="tach.js"></script>
+<script src="trang.js"></script>
+</body>
+</html>
