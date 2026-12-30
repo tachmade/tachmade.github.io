@@ -3,7 +3,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const tien=n=>n.toLocaleString('vi-VN')+' đ',an=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---- tách lớn ---- */
-const mo=$('.mo'),tran=$('.tran'),tl=new Tach($('#tach-lon')),MA=['kinh','suong','gac','ghe','meo'],MAU={kinh:'#0f4b45',suong:'#b93622',gac:'#4c3492',ghe:'#ffd032',meo:'#8fd3b3'};
+const mo=$('.mo'),tran=$('.tran'),tl=new Tach($('#tach-lon')),MA=['kinh','suong','gac','ghe','meo','then'],MAU={kinh:'#0f4b45',suong:'#b93622',gac:'#4c3492',ghe:'#ffd032',meo:'#8fd3b3',then:'#070403'};
 const tai={};const nap=k=>tai[k]??=tl.nap(k,`media/mat-${k}.webp`);
 let nay='kinh',lan=0;
 nap('kinh').then(()=>tl.dat('kinh')).catch(()=>{});
@@ -16,7 +16,7 @@ async function doi(k){if(k==nay)return;const l=++lan;nay=k;$$('.khay button').fo
   const a=tran.animate([{clipPath:`circle(${r.width*.3}px at ${x}px ${y}px)`},{clipPath:`circle(${Math.hypot(Math.max(x,h.width-x),Math.max(y,h.height-y))+20}px at ${x}px ${y}px)`}],{duration:1150,easing:'cubic-bezier(.6,0,.2,1)'});
   setTimeout(()=>{if(l==lan)mo.style.setProperty('--chu',['ghe','meo'].includes(k)?'#17205a':'#fff')},420);
   a.onfinish=()=>{xong();if(l==lan){mo.style.removeProperty('--chu')}}}
-$$('.khay button').forEach(b=>b.onclick=()=>{doi(b.dataset.q);b.scrollIntoView({block:'nearest',inline:'center',behavior:im?'auto':'smooth'})});
+$$('.khay button').forEach(b=>b.onclick=()=>{doi(b.dataset.q);{const y=b.parentNode;y.scrollTo({left:b.offsetLeft-(y.clientWidth-b.offsetWidth)/2,behavior:im?'auto':'smooth'})}});
 const ke=()=>doi(MA[(MA.indexOf(nay)+1)%MA.length]);
 tl.nghe=q=>{if(q>3.2&&tl.t>=1)ke()};            // khuấy đủ vòng thì sang quán khác
 {let p;tl.cv.addEventListener('pointerdown',e=>p=[e.clientX,e.clientY]);tl.cv.addEventListener('click',e=>{if(!p||Math.hypot(e.clientX-p[0],e.clientY-p[1])<8)ke()})}

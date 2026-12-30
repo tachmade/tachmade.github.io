@@ -26,7 +26,7 @@ button,input,select{font:inherit;color:inherit}
 .bao{min-height:1.6em;font-size:16px}
 
 /* màn hình đầu */
-.mo,.cuoi{position:relative;overflow:hidden;background:var(--ban);color:var(--chu);isolation:isolate}
+.mo,.cuoi{position:relative;overflow:hidden;overflow:clip;background:var(--ban);color:var(--chu);isolation:isolate}
 .mo{height:max(100svh,640px);max-height:1200px;--tc:min(126svh,82vw,1500px);--tx:71%;--ty:55%}
 .tran{position:absolute;inset:0;z-index:-1}
 .dau{position:relative;z-index:3;display:flex;align-items:center;gap:34px;padding:20px var(--le)}
@@ -45,6 +45,7 @@ h1{font-size:clamp(44px,5.3vw,88px);line-height:1.02;letter-spacing:-.02em}
 .khay button::before{flex:none;content:"";width:20px;height:20px;border-radius:50%;border:2px solid currentColor;transition:background .3s,box-shadow .3s}
 .khay button[aria-pressed=true]::before{background:currentColor;box-shadow:inset 0 0 0 3px var(--ban)}
 .khay button:hover{text-decoration:underline;text-underline-offset:.35em}
+@media (min-width:1000px) and (max-width:1500px) and (min-aspect-ratio:17/10){.mo{--tx:74%}.khay{gap:6px 16px}.khay button{gap:7px}}
 
 
 /* trang mẫu */
